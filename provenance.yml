@@ -5,6 +5,9 @@ artifacts:
   conformance/cullen-frost-bankers-conformance.yml:
     method: searched
     evidence: declared in the artifact
+  eligibility/cullen-frost-bankers-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
   finops/cullen-frost-bankers-finops.yml:
     method: generated
     evidence: declared in the artifact
@@ -20,7 +23,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -86,6 +89,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/cullen-frost-bankers-lifecycle.yml:
     method: unknown
     evidence: no authorship recorded
@@ -98,12 +104,18 @@ artifacts:
   plans/cullen-frost-bankers-plans-pricing.yml:
     method: generated
     evidence: declared in the artifact
+  privacy/cullen-frost-bankers-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/cullen-frost-bankers-rate-limits.yml:
     method: generated
     evidence: declared in the artifact
   security/cullen-frost-bankers-domain-security.yml:
     method: unknown
     evidence: no authorship recorded
+  terms/cullen-frost-bankers-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
   well-known/cullen-frost-bankers-well-known.yml:
     method: unknown
     evidence: no authorship recorded
